@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -11,15 +10,15 @@
     <meta name="description"
         content="Página de pedidos do restaurante Sabor do Quintal. Escolha seus pratos, bebidas, quantidades e observações.">
 
-    <meta name="keywords"
-        content="Sabor do Quintal, restaurante, pedido, cardápio, comida caseira">
+    <meta name="keywords" content="Sabor do Quintal, restaurante, pedido, cardápio, comida caseira">
 
     <meta name="author" content="Luara Pires, Misael fonseca">
+    <link rel="icon" type="image/png" href="../faviconn.png">
+
 
     <title>Sabor do Quintal - Pedido</title>
 
     <style>
-
         * {
             box-sizing: border-box;
         }
@@ -50,7 +49,7 @@
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
         }
 
-        header > a {
+        header>a {
             position: absolute;
             left: 35px;
             top: 8px;
@@ -490,7 +489,7 @@
                 height: 85px;
             }
 
-            header > a {
+            header>a {
                 left: 20px;
             }
 
@@ -523,7 +522,7 @@
                 height: 80px;
             }
 
-            header > a {
+            header>a {
                 left: 10px;
                 width: 60px;
                 height: 60px;
@@ -597,7 +596,6 @@
             }
 
         }
-
     </style>
 
 </head>
@@ -608,13 +606,9 @@
 
     <header>
 
-        <a href="pagina_principal.html"
-            aria-label="Voltar para a página principal">
+        <a href="pagina_principal.html" aria-label="Voltar para a página principal">
 
-            <img
-                src="../faviconn.png"
-                class="logo"
-                alt="Logo Sabor do Quintal">
+            <img src="../faviconn.png" class="logo" alt="Logo Sabor do Quintal">
 
         </a>
 
@@ -655,10 +649,7 @@
 
                 <div id="listaPratos"></div>
 
-                <button
-                    type="button"
-                    class="btn-adicionar"
-                    onclick="adicionarPrato()">
+                <button type="button" class="btn-adicionar" onclick="adicionarPrato()">
 
                     + Adicionar outro prato
 
@@ -675,10 +666,7 @@
 
                 <div id="listaBebidas"></div>
 
-                <button
-                    type="button"
-                    class="btn-adicionar"
-                    onclick="adicionarBebida()">
+                <button type="button" class="btn-adicionar" onclick="adicionarBebida()">
 
                     + Adicionar outra bebida
 
@@ -701,18 +689,13 @@
 
             <div class="botoes-final">
 
-                <a
-                    href="cardapio.html"
-                    class="btn btn-voltar">
+                <a href="cardapio.html" class="btn btn-voltar">
 
                     VOLTAR
 
                 </a>
 
-                <button
-                    type="button"
-                    class="btn btn-continuar"
-                    onclick="continuar()">
+                <button type="button" class="btn btn-continuar" onclick="continuar()">
 
                     CONTINUAR
 
@@ -722,12 +705,12 @@
 
         </div>
 
-    </main>
 
 
-    <!-- TELA FINAL -->
 
-    <main id="telaFinal">
+        <!-- TELA FINAL -->
+
+        <!-- git id="telaFinal"> -->
 
         <div class="tela-final-card">
 
@@ -757,19 +740,13 @@
 
             <div class="botoes-final">
 
-                <button
-                    type="button"
-                    class="btn btn-voltar"
-                    onclick="voltarPedido()">
+                <button type="button" class="btn btn-voltar" onclick="voltarPedido()">
 
                     VOLTAR
 
                 </button>
 
-                <button
-                    type="button"
-                    class="btn btn-continuar"
-                    onclick="mostrarNota()">
+                <button type="button" class="btn btn-continuar" onclick="mostrarNota()">
 
                     NOTA FISCAL
 
@@ -841,19 +818,13 @@
 
             <div class="botoes-final botoes-nota">
 
-                <button
-                    type="button"
-                    class="btn btn-voltar"
-                    onclick="voltarFinal()">
+                <button type="button" class="btn btn-voltar" onclick="voltarFinal()">
 
                     VOLTAR
 
                 </button>
 
-                <button
-                    type="button"
-                    class="btn btn-continuar"
-                    onclick="imprimirNota()">
+                <button type="button" class="btn btn-continuar" onclick="imprimirNota()">
 
                     IMPRIMIR
 
@@ -1405,7 +1376,7 @@
 
             const bebida =
                 bebidas[
-                    parseInt(select.value)
+                parseInt(select.value)
                 ];
 
             if (
@@ -1575,9 +1546,9 @@
 
                         const produto =
                             listaProdutos[
-                                parseInt(
-                                    select.value
-                                )
+                            parseInt(
+                                select.value
+                            )
                             ];
 
                         const campoObservacao =
@@ -1906,28 +1877,27 @@
 
                             <strong>
                                 ${escaparTexto(
-                                    item.nome
-                                )}
+                        item.nome
+                    )}
                             </strong>
 
-                            ${
-                                item.sabor
-                                    ? `
+                            ${item.sabor
+                            ? `
 
                                         <span class="sabor-resumo">
 
                                             🥤 Sabor:
                                             <strong>
                                                 ${escaparTexto(
-                                                    item.sabor
-                                                )}
+                                item.sabor
+                            )}
                                             </strong>
 
                                         </span>
 
                                       `
-                                    : ""
-                            }
+                            : ""
+                        }
 
                             <br>
 
@@ -1938,26 +1908,25 @@
 
                             Subtotal:
                             ${formatarDinheiro(
-                                item.subtotal
-                            )}
+                            item.subtotal
+                        )}
 
-                            ${
-                                item.observacao
-                                    ? `
+                            ${item.observacao
+                            ? `
 
                                         <span
                                             class="observacao-resumo">
 
                                             📝 Observação:
                                             ${escaparTexto(
-                                                item.observacao
-                                            )}
+                                item.observacao
+                            )}
 
                                         </span>
 
                                       `
-                                    : ""
-                            }
+                            : ""
+                        }
 
                         </div>
 
@@ -2085,8 +2054,8 @@
                             <span>
 
                                 ${escaparTexto(
-                                    item.nome
-                                )}
+                        item.nome
+                    )}
 
                                 <br>
 
@@ -2097,17 +2066,16 @@
                             <strong>
 
                                 ${formatarDinheiro(
-                                    item.subtotal
-                                )}
+                        item.subtotal
+                    )}
 
                             </strong>
 
                         </div>
 
 
-                        ${
-                            item.sabor
-                                ? `
+                        ${item.sabor
+                            ? `
 
                                     <div
                                         class="sabor-nota">
@@ -2118,19 +2086,18 @@
                                         </strong>
 
                                         ${escaparTexto(
-                                            item.sabor
-                                        )}
+                                item.sabor
+                            )}
 
                                     </div>
 
                                   `
-                                : ""
+                            : ""
                         }
 
 
-                        ${
-                            item.observacao
-                                ? `
+                        ${item.observacao
+                            ? `
 
                                     <p
                                         class="observacao-nota">
@@ -2142,13 +2109,13 @@
                                         </strong>
 
                                         ${escaparTexto(
-                                            item.observacao
-                                        )}
+                                item.observacao
+                            )}
 
                                     </p>
 
                                   `
-                                : ""
+                            : ""
                         }
 
                     `;
@@ -2212,4 +2179,3 @@
 </body>
 
 </html>
-```

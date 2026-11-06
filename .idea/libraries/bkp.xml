@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="bkp">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bkp.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
